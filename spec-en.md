@@ -1,6 +1,6 @@
 # AI Agent UI Interaction Design Language
 
-> Version v3.5 | 2026-12-02 | Author: Snow Wing  
+> Version v3.6 | 2026-12-02 | Author: Snow Wing  
 > Purpose: to give the UI and interaction problems of AI-built software a vocabulary that can be read, written, and placed directly onto the design file.  
 > Summary: **this is not a programming language. It is a naming convention that lets AI and humans agree on "what the interface looks like" and "what happens when it is touched".**  
 > Note: **this document applies to any software with a graphical interface; any software with a graphical interface can use this design approach.**

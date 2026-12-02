@@ -5,7 +5,7 @@
 
 |  |  |
 |---|---|
-| 版本 Version | **v3.5** |
+| 版本 Version | **v3.6** |
 | 日期 Date | 2026-12-02 |
 | 作者 Author | Snow Wing |
 | 状态 Status | 可用 / Usable — stable draft |
@@ -63,7 +63,8 @@ F | SCL启动器 主界面
 
 ## 现状与边界
 
-- **v3.5 是当前定稿**，中英两版内容对齐。历史版本见 git tag。
+- **v3.6 是当前定稿**，中英两版内容对齐。历史版本见 git tag。
+- **v3.6 的改动**：容器命名统一为「半角竖线，两侧各留一个半角空格」——`S | 名称`、`R | 名称`、`F | 名称`。v3.5 的无空格写法（`S|名称`）作废。理由是前缀与名字各自成词，图层名在图层树里更容易一眼分读。
 - 它是**语言**，但不是编程语言，也不是某个软件的规范。首个实践案例是 SCL 启动器（进行中），但那只是实例之一。
 - 适合结构化交互界面（按钮、菜单、面板、多状态控件）；不适合纯插画、海报这类没有交互结构的视觉。
 - 仍在演进。见下方 Open questions。
@@ -95,6 +96,6 @@ F | SCL启动器 主界面
 
 **How to read.** Chapter 5 is the language itself; Appendix A works one complete example; Chapter 2 is the workflow. Chapters 1 and 6 argue why it is needed.
 
-**Status.** v3.5 is the current edition; both languages are aligned. It is a language — not a programming language, and not a spec for one product; SCL Launcher is merely its first case in progress. Open questions are listed above and in both editions.
+**Status.** v3.6 is the current edition; both languages are aligned. v3.6 unifies container naming as `S | Name` — one half-width space on each side of the bar — replacing the unspaced form used in v3.5. It is a language — not a programming language, and not a spec for one product; SCL Launcher is merely its first case in progress. Open questions are listed above and in both editions.
 
 **License.** [CC BY-NC 4.0](./LICENSE) — free to share and adapt with attribution, **non-commercial only**. Commercial use requires prior written permission from the author.
