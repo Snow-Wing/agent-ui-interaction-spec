@@ -1,0 +1,2 @@
+# 统一按 LF 存储与检出，保证 spec-zh.md / spec-en.md 与母本逐字节一致
+* text=auto eol=lf
