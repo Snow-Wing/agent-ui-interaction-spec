@@ -99,9 +99,7 @@ Dynamic design    leads + transitions    clickable, visible, reproducible
 The program       real functionality      appearance from the design, feel from the parameters
 ```
 
-|                                                                                        |              |                                                                                                                                                                                                                                                                                                        |
-| -------------------------------------------------------------------------------------- | ------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| **Looking left, it turns the static design's naming into something clickable.** Is \`S | Menu (led "F | Main interface Sidebar expanded")\` actually comfortable to use? Does the sidebar push in or float over? Does "Back" really step back one state? One click answers all of it. These questions cannot be checked in the static design, and by the time they show up in the code it is already too late. |
+**Looking left, it turns the static design's naming into something clickable.** Is `S | Menu (led "F | Main interface Sidebar expanded")` actually comfortable to use? Does the sidebar push in or float over? Does "Back" really step back one state? One click answers all of it. These questions cannot be checked in the static design, and by the time they show up in the code it is already too late.
 
 **Looking right, it gives the code a reproducible sample of behaviour.** Transition duration, easing curve, ordering, the timing of state changes — all pinned down inside a file that runs. Implementation copies the parameters instead of each party interpreting "a bit faster" or "a bit softer" for themselves.
 
@@ -359,8 +357,6 @@ S|Menu (led "self" 1>>2; led "F|Main interface Sidebar expanded")
 #### 5.3.5 Three reminders
 
 1. **This is not code.** It is not a programming language and not pseudocode. It is only container naming inside the static design (the project file) — naming used to express an Element's leads and thereby fix the interaction logic.
-|  |  |
-| --- | --- |
 2. **Use half-width symbols.** `|`, `>>` and `;` must all be half-width (ASCII); the full-width look-alikes produced by a CJK input method are a different character inside a layer name.
 3. **A state name states a state** (Default / Selected / Pressed / Back). Do not write actions or effects into it.
 
@@ -420,8 +416,6 @@ F|Main interface Sidebar expanded (led "F|Main interface")
 How to read it:
 
 - The first line says that the Frame "Main interface", by swipe, leads to the Frame "Sidebar expanded".
-|  |  |
-| --- | --- |
 - `S|Menu` carries two leads at once: press feedback (it leads itself) and expanding the menu (it leads a Frame).
 - Everything else in the new Frame is **kept as it is**; the only addition is the Region `R|Sidebar` — which is exactly how "a state change of a Frame of interface" is written.
 - The lead on the first line of the new Frame is the reverse, collapsing action.
