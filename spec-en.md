@@ -277,13 +277,13 @@ Naming syntax is written on the container layer names of the **static design** (
 It matches the Container's real name in the design tool:
 
 ```
-S|Button          Set
-R|Menu            Region
-F|Main interface  Frame of interface
+S | Button          Set
+R | Menu            Region
+F | Main interface  Frame of interface
 ```
 
 - The prefixes `S` / `R` / `F` stand for Set, Region and Frame of interface.
-- The vertical bar is **half-width (ASCII)**, with no space between it and the letter, or between it and the name.
+- The vertical bar is **half-width (ASCII)** with **one half-width space on each side**: `S | Button`. The spaces let the prefix and the name stand as separate words, so a reader can tell at a glance which kind of Container it is and what it is called.
 - Loose pieces that have no multiple states and are not Containers (dividers, readouts, background gradients) take no prefix; they use their plain semantic name.
 - The name after the prefix may be in any language; the examples here use English.
 
@@ -292,7 +292,7 @@ F|Main interface  Frame of interface
 A state layer is named **number + space + state name**, numbering from 1, and **1 is always the default state**:
 
 ```
-S|Button
+S | Button
     1 Default
     2 Selected
     3 Pressed
@@ -308,7 +308,7 @@ S|Button
 **One Lead moves one step.** A state change always passes through each step in turn — even a direct click necessarily paints the "Selected" appearance first, and only then settles into the following state. So a leap across states does not really exist in a UI, and **`1>>3` is never a valid form**. To go from default to the third state, write two leads:
 
 ```
-S|Button (led "self" 1>>2; led "self" 2>>3)
+S | Button (led "self" 1>>2; led "self" 2>>3)
 ```
 
 This has a further advantage: the name tells you how many visual changes will occur, so nobody has to guess whether a skipped number concealed an in-between state.
@@ -318,8 +318,8 @@ This has a further advantage: the name tells you how many visual changes will oc
 This is where the "lead" action and the state change are written. It is an action, yet it is **written after the container name**:
 
 ```
-S|<set name> (led "<target>" <order>)
-F|<frame name> (led "<target>" <order>)
+S | <set name> (led "<target>" <order>)
+F | <frame name> (led "<target>" <order>)
 ```
 
 - `led` means lead.
@@ -330,28 +330,28 @@ F|<frame name> (led "<target>" <order>)
 #### 5.3.4 Written forms and meanings
 
 ```
-S|Button (led "F|Main interface")      on click, go to the main interface (Set leads Frame)
-S|Button (led "R|Menu")                on click, expand the Region "Menu" (Set leads Region)
-S|Button (led "S|Settings" 1>>2)       on click, take the Set "Settings" from default to selected (Set leads Set)
-S|Button (led "self" 1>>2)             on click, take itself from default to selected (Set leads itself)
-S|Button (led "self" 2>>1)             clicked again, itself returns to default
-S|Back (led "dcd" q>>p)                Back: take the currently selected Set from its next state back to its previous one
-F|Main interface (led "F|Main interface Sidebar expanded")
+S | Button (led "F | Main interface")        on click, go to the main interface (Set leads Frame)
+S | Button (led "R | Menu")                  on click, expand the Region "Menu" (Set leads Region)
+S | Button (led "S | Settings" 1>>2)         on click, take the Set "Settings" from default to selected (Set leads Set)
+S | Button (led "self" 1>>2)                 on click, take itself from default to selected (Set leads itself)
+S | Button (led "self" 2>>1)                 clicked again, itself returns to default
+S | Back (led "dcd" q>>p)                    Back: take the currently selected Set from its next state back to its previous one
+F | Main interface (led "F | Main interface Sidebar expanded")
                                        swipe to expand: Frame leads Frame (a gesture, no specific control)
-F|Main interface Sidebar expanded (led "F|Main interface")
+F | Main interface Sidebar expanded (led "F | Main interface")
                                        swipe back to collapse: the reverse lead
 ```
 
 When the target has to be named explicitly, `dcd` can be written together with a named target:
 
 ```
-S|Back (led "dcd S|Start game" q>>p)   explicit: select "Start game" first, then step it back one state
+S | Back (led "dcd S | Start game" q>>p)   explicit: select "Start game" first, then step it back one state
 ```
 
 When one Container carries several leads, write them in the same pair of brackets, separated by semicolons:
 
 ```
-S|Menu (led "self" 1>>2; led "F|Main interface Sidebar expanded")
+S | Menu (led "self" 1>>2; led "F | Main interface Sidebar expanded")
 ```
 
 #### 5.3.5 Three reminders
@@ -394,28 +394,28 @@ The final goal is one thing only: **that the program AI produces and the interac
 Taking "Main interface" and "Sidebar expanded" as the example, the naming on the static design looks roughly like this:
 
 ```
-F|Main interface (led "F|Main interface Sidebar expanded")
-    R|Top status bar
-        S|Time (led "self" p>>q)
-    R|Primary action area
-        S|Start game (led "self" 1>>2; led "self" 2>>3)
-        S|Settings   (led "self" 1>>2)
-        S|Delete     (led "self" 1>>2)
-    R|Bottom bar
+F | Main interface (led "F | Main interface Sidebar expanded")
+    R | Top status bar
+        S | Time (led "self" p>>q)
+    R | Primary action area
+        S | Start game (led "self" 1>>2; led "self" 2>>3)
+        S | Settings   (led "self" 1>>2)
+        S | Delete     (led "self" 1>>2)
+    R | Bottom bar
         Bar top hairline
-        S|Menu (led "self" 1>>2; led "F|Main interface Sidebar expanded")
-        S|Back (led "dcd" q>>p)
+        S | Menu (led "self" 1>>2; led "F | Main interface Sidebar expanded")
+        S | Back (led "dcd" q>>p)
 
-F|Main interface Sidebar expanded (led "F|Main interface")
-    R|Sidebar
-        S|New
-        S|Open
+F | Main interface Sidebar expanded (led "F | Main interface")
+    R | Sidebar
+        S | New
+        S | Open
     (everything else identical to the original Frame)
 ```
 
 How to read it:
 
 - The first line says that the Frame "Main interface", by swipe, leads to the Frame "Sidebar expanded".
-- `S|Menu` carries two leads at once: press feedback (it leads itself) and expanding the menu (it leads a Frame).
-- Everything else in the new Frame is **kept as it is**; the only addition is the Region `R|Sidebar` — which is exactly how "a state change of a Frame of interface" is written.
+- `S | Menu` carries two leads at once: press feedback (it leads itself) and expanding the menu (it leads a Frame).
+- Everything else in the new Frame is **kept as it is**; the only addition is the Region `R | Sidebar` — which is exactly how "a state change of a Frame of interface" is written.
 - The lead on the first line of the new Frame is the reverse, collapsing action.
