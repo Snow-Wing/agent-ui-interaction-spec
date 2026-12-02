@@ -64,7 +64,7 @@ F|SCL启动器 主界面
 ## 现状与边界
 
 - **v3.5 是当前定稿**，中英两版内容对齐。历史版本见 git tag。
-- 它是**语言**，不是某个软件的规范。首个实践案例是 SCL 启动器（进行中），但那只是实例之一。
+- 它是**语言**，但不是编程语言，也不是某个软件的规范。首个实践案例是 SCL 启动器（进行中），但那只是实例之一。
 - 适合结构化交互界面（按钮、菜单、面板、多状态控件）；不适合纯插画、海报这类没有交互结构的视觉。
 - 仍在演进。见下方 Open questions。
 
@@ -93,4 +93,4 @@ F|SCL启动器 主界面
 
 **How to read.** Chapter 5 is the language itself; Appendix A works one complete example; Chapter 2 is the workflow. Chapters 1 and 6 argue why it is needed.
 
-**Status.** v3.5 is the current edition; both languages are aligned. It is a language, not a spec for one product — SCL Launcher is merely its first case in progress. Open questions are listed above and in both editions.
+**Status.** v3.5 is the current edition; both languages are aligned. It is a language — not a programming language, and not a spec for one product; SCL Launcher is merely its first case in progress. Open questions are listed above and in both editions.
