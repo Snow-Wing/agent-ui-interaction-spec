@@ -9,7 +9,7 @@
 | 日期 Date | 2026-12-02 |
 | 作者 Author | Snow Wing |
 | 状态 Status | 可用 / Usable — stable draft |
-| 许可 License | [CC BY 4.0](./LICENSE) |
+| 许可 License | [CC BY-NC 4.0](./LICENSE)（不可商用 / NonCommercial） |
 
 **中文定稿 → [`spec-zh.md`](./spec-zh.md)**　｜　**English → [`spec-en.md`](./spec-en.md)**
 
@@ -79,7 +79,9 @@ F|SCL启动器 主界面
 
 ## 许可
 
-[CC BY 4.0](./LICENSE) — 可自由传播、改编、商用，须署名。
+[CC BY-NC 4.0](./LICENSE) — 可自由传播、改编，**不可用于商业用途**，须署名。
+
+商用授权暂不开放。如果你的场景涉及商业使用（包含商业产品内部采用、付费服务、商业培训等），请先与作者联系取得书面许可。
 
 ---
 
@@ -94,3 +96,5 @@ F|SCL启动器 主界面
 **How to read.** Chapter 5 is the language itself; Appendix A works one complete example; Chapter 2 is the workflow. Chapters 1 and 6 argue why it is needed.
 
 **Status.** v3.5 is the current edition; both languages are aligned. It is a language — not a programming language, and not a spec for one product; SCL Launcher is merely its first case in progress. Open questions are listed above and in both editions.
+
+**License.** [CC BY-NC 4.0](./LICENSE) — free to share and adapt with attribution, **non-commercial only**. Commercial use requires prior written permission from the author.
