@@ -37,7 +37,11 @@
 - **v3.6 是当前定稿**，中英两版内容对齐。历史版本见 git tag。
 - 它是**语言**，但不是编程语言，也不是某个软件的规范。首个实践案例是 SCL 启动器（进行中），但那只是实例之一。
 - 适合结构化交互界面（按钮、菜单、面板、多状态控件）；不适合纯插画、海报这类没有交互结构的视觉。
-- 仍在演进。
+- 仍在演进，未来有可能会推出配套软件。
+
+## 配套软件
+
+与普通设计软件不同，其将使用 **节点——连线** 模型，可视化的形象表达该设计语言，让任何AI去操作设计语言，而并非是书写设计语言。
 
 ## 许可
 
@@ -62,6 +66,8 @@
 - **v3.6 is the current edition**; both languages are aligned. Historical versions are available as git tags.
 - It is a **language**, but not a programming language, and not a specification for one product. Its first practice case is SCL Launcher (in progress), but that is only one instance.
 - Suited to structured interactive interfaces (buttons, menus, panels, multi-state controls); not suited to pure illustration or posters — visuals with no interaction structure.
-- Still evolving.
+- Still evolving; a companion application may be released in the future.
+
+**Companion software.** Unlike ordinary design software, it uses a **node–link** model — a visual, spatial rendering of this language, so that any AI can *operate* the language rather than *write* it.
 
 **License.** [CC BY-NC 4.0](./LICENSE) — free to share and adapt with attribution, **non-commercial only**. Commercial use requires prior written permission from the author.
