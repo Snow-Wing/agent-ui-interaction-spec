@@ -22,7 +22,7 @@
 
 ## 这是什么
 
-这是一篇文档：一份写给 AI 看、也写给人看的 **UI 描述语言规范**。它不生成代码，也不画画，只规定一件事——怎么用一套固定的命名，把「容器怎么嵌套、一个元素有哪几个状态、点它会引出什么」写进设计软件的图层名里。全文七章加一个附录，语法本身在第五章，一个完整的例子在附录 A。
+这是一篇文档：一份写给 AI 看、也写给人看的 **UI 描述语言规范**。
 
 ## 它解决什么
 
@@ -49,7 +49,7 @@
 
 # English
 
-**What it is.** This is a document — a **specification of a UI description language**, written to be read by an AI agent as much as by a human. It generates no code and draws nothing; it fixes one thing — how to record, inside the layer names of a design tool, how containers nest, which states an element has, and what a tap leads to. Seven chapters plus one appendix: the grammar itself is Chapter 5, and a complete worked example is Appendix A.
+**What it is.** This is a document — a **specification of a UI description language**, written to be read by an AI agent as much as by a human.
 
 **The problem.** Natural language describing an interface leaves three ambiguities:
 
@@ -57,6 +57,11 @@
 - **State**
 - **Behaviour**
 
-**Status.** v3.6 is the current edition; both languages are aligned. v3.6 unifies container naming as `S | Name` — one half-width space on each side of the bar — replacing the unspaced form used in v3.5. It is a language — not a programming language, and not a spec for one product; SCL Launcher is merely its first case in progress.
+**Status.**
+
+- **v3.6 is the current edition**; both languages are aligned. Historical versions are available as git tags.
+- It is a **language**, but not a programming language, and not a specification for one product. Its first practice case is SCL Launcher (in progress), but that is only one instance.
+- Suited to structured interactive interfaces (buttons, menus, panels, multi-state controls); not suited to pure illustration or posters — visuals with no interaction structure.
+- Still evolving.
 
 **License.** [CC BY-NC 4.0](./LICENSE) — free to share and adapt with attribution, **non-commercial only**. Commercial use requires prior written permission from the author.
