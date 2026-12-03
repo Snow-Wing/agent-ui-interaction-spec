@@ -41,7 +41,7 @@
 
 ## 配套软件
 
-与普通设计软件不同，其将使用 **节点——连线** 模型，可视化的形象表达该设计语言，让任何AI去操作设计语言，而并非是书写设计语言。
+与普通设计软件不同，其将使用 **节点—连线** 模型，可视化的形象表达该设计语言，让人和AI去操作设计语言，而并非是书写设计语言。
 
 ## 许可
 
@@ -68,6 +68,6 @@
 - Suited to structured interactive interfaces (buttons, menus, panels, multi-state controls); not suited to pure illustration or posters — visuals with no interaction structure.
 - Still evolving; a companion application may be released in the future.
 
-**Companion software.** Unlike ordinary design software, it uses a **node–link** model — a visual, spatial rendering of this language, so that any AI can *operate* the language rather than *write* it.
+**Companion software.** Unlike ordinary design software, it uses a **node–link** model — a visual, spatial rendering of this language, so that people and AI can *operate* the language rather than *write* it.
 
 **License.** [CC BY-NC 4.0](./LICENSE) — free to share and adapt with attribution, **non-commercial only**. Commercial use requires prior written permission from the author.
