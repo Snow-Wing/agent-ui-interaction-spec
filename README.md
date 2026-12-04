@@ -41,7 +41,7 @@
 - 适合结构化交互界面（按钮、菜单、面板、多状态控件）；不适合纯插画、海报这类没有交互结构的视觉。
 - 仍在演进，未来有可能会推出配套软件。
 
-## 配套软件
+## 配套软件 （暂未完成）
 
 与普通设计软件不同，其将使用 **节点—连线** 模型，可视化的形象表达该设计语言，让人和AI去操作设计语言，而并非是书写设计语言。
 
@@ -72,6 +72,6 @@ This document aims to eliminate all three.
 - Suited to structured interactive interfaces (buttons, menus, panels, multi-state controls); not suited to pure illustration or posters — visuals with no interaction structure.
 - Still evolving; a companion application may be released in the future.
 
-**Companion software.** Unlike ordinary design software, it uses a **node–link** model — a visual, spatial rendering of this language, so that people and AI can *operate* the language rather than *write* it.
+**Companion software (not yet built).** Unlike ordinary design software, it uses a **node–link** model — a visual, spatial rendering of this language, so that people and AI can *operate* the language rather than *write* it.
 
 **License.** [CC BY-NC 4.0](./LICENSE) — free to share and adapt with attribution, **non-commercial only**. Commercial use requires prior written permission from the author.
