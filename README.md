@@ -72,6 +72,6 @@ This document aims to eliminate all three.
 - Suited to structured interactive interfaces (buttons, menus, panels, multi-state controls); not suited to pure illustration or posters — visuals with no interaction structure.
 - Still evolving; a companion application may be released in the future.
 
-**Companion software (not yet built).** Unlike ordinary design software, it uses a **node–link** model — a visual, spatial rendering of this language, so that people and AI can *operate* the language rather than *write* it.
+**Companion software (not yet built).** Unlike ordinary design software, it uses a **node–link** model — a visual, spatial rendering of this language, so that humans and AI can *operate* the language rather than *write* it.
 
 **License.** [CC BY-NC 4.0](./LICENSE) — free to share and adapt with attribution, **non-commercial only**. Commercial use requires prior written permission from the author.
